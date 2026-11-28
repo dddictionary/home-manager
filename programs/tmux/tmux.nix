@@ -55,6 +55,12 @@
 
       # Allow terminal escape passthrough (kitty graphics for fastfetch, etc.)
       set -g allow-passthrough on
+
+      # Make shells in tmux always re-source home-manager's session vars.
+      # Otherwise the server's inherited __HM_SESS_VARS_SOURCED=1 makes
+      # hm-session-vars.sh a no-op, so vars added after the server started
+      # (e.g. NODE_EXTRA_CA_CERTS) never reach new panes.
+      set-environment -g -u __HM_SESS_VARS_SOURCED
     '';
   };
 }

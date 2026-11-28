@@ -142,6 +142,12 @@ in {
     EDITOR = "nvim";
     PAGER = "less";
     KUBECONFIG = "${config.home.homeDirectory}/.kube/config";
+  } // lib.optionalAttrs pkgs.stdenv.isDarwin {
+    # Point Node (Claude Code), OpenSSL and Nix at the macOS system CA bundle;
+    # fixes UNABLE_TO_GET_ISSUER_CERT_LOCALLY.
+    NODE_EXTRA_CA_CERTS = "/etc/ssl/cert.pem";
+    SSL_CERT_FILE = "/etc/ssl/cert.pem";
+    NIX_SSL_CERT_FILE = "/etc/ssl/cert.pem";
   };
 
   home.sessionPath = [
