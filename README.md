@@ -11,6 +11,7 @@ home-manager/
 ├── programs/
 │   ├── git.nix
 │   ├── zsh.nix
+│   ├── fish.nix            # fish port of zsh.nix (trial; zsh stays the login shell)
 │   ├── terminal.nix
 │   ├── tmux.nix
 │   ├── kitty.nix

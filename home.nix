@@ -49,6 +49,7 @@ in {
     ./programs/kitty/kitty.nix
     ./programs/fastfetch.nix
     ./programs/zsh.nix
+    ./programs/fish.nix
     ./programs/yazi.nix
     ./programs/latex.nix
     ./programs/rust.nix
