@@ -85,6 +85,7 @@ in {
       ruby
       go
       btop
+      htop
       ncdu
       ani-cli
       curl
