@@ -34,7 +34,7 @@
         @define-color crust #11111b;
 
         * {
-          font-family: "Blex Mono Nerd Font", monospace;
+          font-family: "Noto Sans Mono", "Symbols Nerd Font Mono", monospace;
           font-size: 14px;
           font-weight: bold;
         }

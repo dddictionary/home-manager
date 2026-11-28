@@ -9,8 +9,8 @@ in
     enable = true;
 
     font = {
-      name = "BlexMono Nerd Font Mono";
-      size = if pkgs.stdenv.isDarwin then 16 else 12;
+      name = "Noto Sans Mono";
+      size = if pkgs.stdenv.isDarwin then 14 else 12;
     };
 
     settings = {

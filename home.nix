@@ -93,7 +93,8 @@ in {
       wget
       httpie
       dnsutils
-      nerd-fonts.blex-mono
+      (noto-fonts.override { variants = [ "NotoSansMono" ]; }) # terminal font (kitty, waybar); kitty bundles its own Nerd Font icons
+      nerd-fonts.symbols-only # Nerd Font icon fallback for non-kitty apps (waybar)
       zsh-powerlevel10k
       zsh-completions
       k9s
