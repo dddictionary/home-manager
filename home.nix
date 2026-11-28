@@ -55,6 +55,7 @@ in {
     ./programs/claude/claude.nix
     ./programs/pi/pi.nix
     ./programs/actual
+    ./programs/ani-cli-rs
     ./programs/linux
     ./files/gitignore.nix
     ./files/graphite.nix
@@ -85,6 +86,7 @@ in {
       go
       btop
       ncdu
+      ani-cli
       curl
       wget
       httpie
