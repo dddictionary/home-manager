@@ -141,6 +141,9 @@
         print -Pn "\e]0;$(print -rD $PWD) | $1\a"
       }
 
+      # === fish-style output for the `time` builtin ===
+      TIMEFMT=$'\n________________________________________________________\nExecuted in  %mE\n   usr time  %mU\n   sys time  %mS\n   cpu       %P\n   max mem   %M KB\n   faults    %F major / %R minor\n   ctx sw    %w vol / %c invol'
+
       # === Source local overrides for per-machine customization ===
       [ -f ~/.zshrc.local ] && source ~/.zshrc.local
 
