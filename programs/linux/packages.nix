@@ -38,6 +38,7 @@
         pandoc
         aoc-cli
         gnumake
+        perf
 
         # Games
         prismlauncher
