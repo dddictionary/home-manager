@@ -319,11 +319,11 @@
         "nixvim": "nixvim"
       },
       "locked": {
-        "lastModified": 1795716397,
-        "narHash": "sha256-uPnk1sSsf1ZTtRWBh8qHDAD4BsZid5COk8hOx6177uw=",
+        "lastModified": 1795987047,
+        "narHash": "sha256-VL83oJjA+jQVwS+Nl73Z9bmzGm0Wuojuj5nBqG2EviY=",
         "owner": "dddictionary",
         "repo": "nixvim",
-        "rev": "0b611fc8e4ba69e5d27dd599c08c4aef818d6cbc",
+        "rev": "ed7056f2762a543609ed723d52a426859de44371",
         "type": "github"
       },
       "original": {
