@@ -174,7 +174,7 @@ in
           test -n "$desktop"; or set desktop hyprland
           switch $desktop
             case plasma
-              set -g _SWITCH_HM linux
+              set -g _SWITCH_HM plasma
             case hyprland
               set -g _SWITCH_HM hyprland
             case '*'

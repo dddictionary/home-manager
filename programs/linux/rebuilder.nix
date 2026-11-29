@@ -8,7 +8,7 @@
       _switch_resolve() {
         local desktop="''${1:-hyprland}"
         case "$desktop" in
-          plasma)   _SWITCH_HM="linux" ;;
+          plasma)   _SWITCH_HM="plasma" ;;
           hyprland) _SWITCH_HM="hyprland" ;;
           *)
             echo "Unknown desktop: $desktop"
