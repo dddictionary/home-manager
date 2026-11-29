@@ -1,6 +1,6 @@
 { config, pkgs, lib, ... }:
-# Port of programs/zsh.nix (plus the zsh bits in actual/ and linux/rebuilder.nix)
-# for trying out fish side by side. zsh stays the login shell; run `fish` to try it.
+# Port of programs/zsh.nix (plus the zsh bits in actual/ and linux/rebuilder.nix).
+# fish is the default shell; zsh is kept in sync as a fallback. See README "Shell".
 let
   # Same palette as the p10k prompt, minus the leading "#" fish doesn't want.
   colors = lib.mapAttrs (_: lib.removePrefix "#") (import ./p10k/themes/kanagawa-dragon.nix);
